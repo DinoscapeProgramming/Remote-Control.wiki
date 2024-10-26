@@ -1,0 +1,1 @@
+This wiki's content has been moved to the website: [remote-control-cnp2.onrender.com](https://remote-control-cnp2.onrender.com/)
